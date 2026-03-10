@@ -47,6 +47,12 @@ openclaw gateway
    ```
 4. DM your bot → run `openclaw pairing approve telegram <CODE>`
 
+### Security / Secrets
+
+- Copy `.env.example` to `.env` and fill in real values (e.g. `OPENCLAW_TELEGRAM_BOT_TOKEN` from BotFather).
+- Do not commit `.env`; it is ignored by git.
+- Use values from `.env` when editing OpenClaw config via `openclaw config edit` or `~/.openclaw/openclaw.json`.
+
 ### Daily News Automation
 
 Set up Windows Task Scheduler:
@@ -59,6 +65,8 @@ Set up Windows Task Scheduler:
 ```
 d:\Develop\openclaw\
 ├── README.md                          # This file
+├── .env.example                       # Env variable template (copy to .env)
+├── .gitignore
 ├── setup.ps1                          # One-time setup script
 ├── daily-news.ps1                     # Daily automation script
 ├── openclaw.config.template.json      # Config reference

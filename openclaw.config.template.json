@@ -17,7 +17,7 @@
   "channels": {
     "telegram": {
       "enabled": true,
-      "botToken": "8680764104:AAEhgIQ6oxZgI5vfojMBTHXGiPETNfvrf3A",
+      "botToken": "YOUR_TOKEN_OR_SET_OPENCLAW_TELEGRAM_BOT_TOKEN",
       "dmPolicy": "pairing",
       "groups": {
         "*": {
